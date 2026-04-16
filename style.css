@@ -1,0 +1,21 @@
+.container{
+    width:300px;
+    height:500px;
+    border-radius: 10px;
+    border:1px solid black;
+    position:relative;
+    overflow-x: hidden;
+}
+.cir{
+    width:300px;
+    height:200px;
+    /* border-radius: 50%; */
+    /* border: 1px solid red; */
+    position:absolute;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    background-color: yellow;
+}
+.data{
+background-color: aqua;
+}
